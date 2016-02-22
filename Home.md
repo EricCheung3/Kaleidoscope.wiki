@@ -15,10 +15,6 @@ Welcome to our system wiki
 
 ### [Media streaming storage manual](https://bitbucket.org/EricCHeung-admin/kaleidoscope/wiki/Streaming%20Storage)
 
-Download the wiki ```
-$ git clone https://EricCHeung-admin@bitbucket.org/EricCHeung-admin/kaleidoscope.git/wiki
-```
-
 
 
 
